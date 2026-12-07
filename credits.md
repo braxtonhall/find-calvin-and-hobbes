@@ -18,6 +18,8 @@
 
 **Logo** from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calvin_and_Hobbes_title.png).
 
+**Corrections** by Braxton Hall, Rob Davlin, and Anonymous.
+
 **Prior Art**
 
 - [s-anand.net](https://web.archive.org/web/20081102153520/http://www.s-anand.net/calvinandhobbes.html#19851117)
